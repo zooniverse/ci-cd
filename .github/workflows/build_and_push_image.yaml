@@ -33,7 +33,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Checkout
-      uses: actions/checkout@v6
+      uses: actions/checkout@v7
       with:
         repository: zooniverse/${{ inputs.repo_name }}
 
@@ -59,7 +59,7 @@ jobs:
       run: echo ${{ inputs.commit_id }} > commit_id.txt
 
     - name: Build and push
-      uses: docker/build-push-action@v6
+      uses: docker/build-push-action@v7
       with:
         context: .
         file: ${{ inputs.file }}
